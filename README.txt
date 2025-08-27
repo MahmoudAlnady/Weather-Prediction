@@ -61,10 +61,11 @@
 
 ## Modeling
 
-We compare two tree‑based classifiers against a Logistic Regression baseline:
+We comparet three tree‑based classifiers against a Logistic Regression baseline:
 
 **RandomForestClassifier** (robust to noise, handles OHE features well)
 **GradientBoostingClassifier** (strong baseline boosting)
+**XGBoost
 
 
 **Train/Test Split:** 80/20 random split with `random_state=42`.
@@ -82,3 +83,4 @@ We compare two tree‑based classifiers against a Logistic Regression baseline:
 Prepared by: **Mahmoud Alnady**
 Project: **RainTomorrow – Weather Prediction (Australia)
 **
+
